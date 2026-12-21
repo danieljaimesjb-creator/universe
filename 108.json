@@ -1,0 +1,36 @@
+{
+    "name":  "Axolotls Universe #109",
+    "description":  "The unic and only Axolotls Meta Universe.",
+    "image":  "https://ipfs.filebase.io/ipfs/bafybeidcvqhbqrkh6li43nj565m5tdo6ztobrbksrad7abu4m2cji3mfhi/108",
+    "attributes":  [
+                       {
+                           "trait_type":  "Background",
+                           "value":  "Rare2"
+                       },
+                       {
+                           "trait_type":  "Wings",
+                           "value":  "None"
+                       },
+                       {
+                           "trait_type":  "Axolotl",
+                           "value":  "Rare3"
+                       },
+                       {
+                           "trait_type":  "Hat",
+                           "value":  "Hoodiehat"
+                       },
+                       {
+                           "trait_type":  "Pants",
+                           "value":  "None"
+                       },
+                       {
+                           "trait_type":  "(Legendary)ExtraItem",
+                           "value":  "None"
+                       },
+                       {
+                           "trait_type":  "Rarity Rank",
+                           "value":  7384,
+                           "display_type":  "number"
+                       }
+                   ]
+}

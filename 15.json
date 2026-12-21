@@ -1,0 +1,36 @@
+{
+    "name":  "Axolotls Universe #16",
+    "description":  "The unic and only Axolotls Meta Universe.",
+    "image":  "https://ipfs.filebase.io/ipfs/bafybeidcvqhbqrkh6li43nj565m5tdo6ztobrbksrad7abu4m2cji3mfhi/15",
+    "attributes":  [
+                       {
+                           "trait_type":  "Background",
+                           "value":  "COMMON LV 7"
+                       },
+                       {
+                           "trait_type":  "Wings",
+                           "value":  "None"
+                       },
+                       {
+                           "trait_type":  "Axolotl",
+                           "value":  "Common2"
+                       },
+                       {
+                           "trait_type":  "Hat",
+                           "value":  "BrainDamageHat"
+                       },
+                       {
+                           "trait_type":  "Pants",
+                           "value":  "None"
+                       },
+                       {
+                           "trait_type":  "(Legendary)ExtraItem",
+                           "value":  "None"
+                       },
+                       {
+                           "trait_type":  "Rarity Rank",
+                           "value":  6444,
+                           "display_type":  "number"
+                       }
+                   ]
+}

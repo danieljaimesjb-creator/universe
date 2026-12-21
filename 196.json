@@ -1,0 +1,36 @@
+{
+    "name":  "Axolotls Universe #197",
+    "description":  "The unic and only Axolotls Meta Universe.",
+    "image":  "https://ipfs.filebase.io/ipfs/bafybeidcvqhbqrkh6li43nj565m5tdo6ztobrbksrad7abu4m2cji3mfhi/196",
+    "attributes":  [
+                       {
+                           "trait_type":  "Background",
+                           "value":  "Rare7"
+                       },
+                       {
+                           "trait_type":  "Wings",
+                           "value":  "None"
+                       },
+                       {
+                           "trait_type":  "Axolotl",
+                           "value":  "SuperRare1"
+                       },
+                       {
+                           "trait_type":  "Hat",
+                           "value":  "DivineAurora"
+                       },
+                       {
+                           "trait_type":  "Pants",
+                           "value":  "Pants6"
+                       },
+                       {
+                           "trait_type":  "(Legendary)ExtraItem",
+                           "value":  "None"
+                       },
+                       {
+                           "trait_type":  "Rarity Rank",
+                           "value":  4022,
+                           "display_type":  "number"
+                       }
+                   ]
+}

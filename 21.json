@@ -1,0 +1,36 @@
+{
+    "name":  "Axolotls Universe #22",
+    "description":  "The unic and only Axolotls Meta Universe.",
+    "image":  "https://ipfs.filebase.io/ipfs/bafybeidcvqhbqrkh6li43nj565m5tdo6ztobrbksrad7abu4m2cji3mfhi/21",
+    "attributes":  [
+                       {
+                           "trait_type":  "Background",
+                           "value":  "SuperRare3"
+                       },
+                       {
+                           "trait_type":  "Wings",
+                           "value":  "SuperRare5"
+                       },
+                       {
+                           "trait_type":  "Axolotl",
+                           "value":  "Rare2"
+                       },
+                       {
+                           "trait_type":  "Hat",
+                           "value":  "CowboyHat"
+                       },
+                       {
+                           "trait_type":  "Pants",
+                           "value":  "Pants8"
+                       },
+                       {
+                           "trait_type":  "(Legendary)ExtraItem",
+                           "value":  "None"
+                       },
+                       {
+                           "trait_type":  "Rarity Rank",
+                           "value":  1336,
+                           "display_type":  "number"
+                       }
+                   ]
+}

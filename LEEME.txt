@@ -1,0 +1,18 @@
+AXOLOTLS UNIVERSE - METADATA HTTPS
+
+Contrato: 0x9943371d86C89fDb2AB3B83fAc5cC021399B49e4
+IDs procesados: 0 a 200
+JSON preparados correctamente: 201
+Fallos: 0
+
+QuÃ© se cambiÃ³:
+- Solo el campo image, de ipfs://CID/ruta a https://ipfs.filebase.io/ipfs/CID/ruta.
+- Se conservaron name, description, attributes y los demÃ¡s campos de cada JSON.
+- Los nombres y nÃºmeros NFT NO fueron renombrados.
+
+IMPORTANTE:
+- Esto solo prepara archivos en este ordenador. NO modifica la blockchain.
+- NO subas la carpeta ni firmes otra transacciÃ³n hasta revisar que los 201 estÃ©n OK.
+- Si faltan archivos, no se debe cambiar la URI base.
+
+Informe: C:\Users\Daniel\Desktop\AxolotlsUniverse_Metadata_Report.csv

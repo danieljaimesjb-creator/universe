@@ -1,0 +1,36 @@
+{
+    "name":  "Axolotls Universe #102",
+    "description":  "The unic and only Axolotls Meta Universe.",
+    "image":  "https://ipfs.filebase.io/ipfs/bafybeidcvqhbqrkh6li43nj565m5tdo6ztobrbksrad7abu4m2cji3mfhi/101",
+    "attributes":  [
+                       {
+                           "trait_type":  "Background",
+                           "value":  "Rare7"
+                       },
+                       {
+                           "trait_type":  "Wings",
+                           "value":  "Rare2"
+                       },
+                       {
+                           "trait_type":  "Axolotl",
+                           "value":  "Legendary4"
+                       },
+                       {
+                           "trait_type":  "Hat",
+                           "value":  "BitCoinHat"
+                       },
+                       {
+                           "trait_type":  "Pants",
+                           "value":  "Pants1"
+                       },
+                       {
+                           "trait_type":  "(Legendary)ExtraItem",
+                           "value":  "None"
+                       },
+                       {
+                           "trait_type":  "Rarity Rank",
+                           "value":  1062,
+                           "display_type":  "number"
+                       }
+                   ]
+}
